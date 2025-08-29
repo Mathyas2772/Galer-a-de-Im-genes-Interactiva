@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Galería de imágenes</title>
+	<link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link rel="icon" href="img\icons\Nagamon.png">
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<header>
+	
+	<div id="logo">Galería de Imágenes</div>
+
+</header>
+
+<nav>
+
+	<ul class="filtros">
+		
+        <li><a href="#" data-filter="all" aria-label="Mostrar todas las Shipfus"><i class="fa-solid fa-images"></i> Todos</a></li>
+		<li><a href="#" data-filter="sakura" aria-label="Mostrar Shipfus del Sakura Empire"><img src="img/icons/50px-Jp_1.png" alt="Sakura Flag"><span> Sakura Empire</span></a></li>
+		<li><a href="#" data-filter="sardegna" aria-label="Mostrar Shipfus del Sardegna Empire"><img src="img/icons/50px-Rn_1.png" alt="Sakura Flag"><span> Sardegna Empire</span></a></li>
+        <li><a href="#" data-filter="eagle" aria-label="Mostrar Shipfus de la Eagle Union><img src="img/icons/50px-Us_1.png" alt="Sakura Flag"><span> Eagle Union</span></a></li>
+        <li><a href="#" data-filter="favorites" aria-label="Mostrar Shipfus faveadas"><i class="fa-solid fa-heart"></i> Favoritos</a></li>
+	
+</nav>
+
+<section>
+
+    <div id="galeria">
+
+        <div class="imagen" data-id="1" data-tag="sakura">
+            <img src="img/sakura/Takao5.png" alt="Takao del Sakura Empire">
+            <p>Takao</p>
+            <i class="fa-solid fa-heart small-favorite-icon" tabindex="0"></i>
+        </div>
+
+        <div class="imagen" data-id="2" data-tag="sakura">
+            <img src="img/sakura/Azuma5.png" alt="Azumama del Sakura Empire">
+            <p>Azumama</p>
+            <i class="fa-solid fa-heart small-favorite-icon" tabindex="0"></i>
+        </div>
+
+        <div class="imagen" data-id="3" data-tag="sakura">
+            <img src="img/sakura/Atago28.png" alt="Atago del Sakura Empire">
+            <p>Atago</p>
+            <i class="fa-solid fa-heart small-favorite-icon" tabindex="0"></i>
+        </div>
+
+        <div class="imagen" data-id="4" data-tag="sardegna">
+            <img src="img/sardegna/Pola&Zara10 (1).png" alt="Pola y Zara del Sardegna Empire">
+            <p>Pola y Zara</p>
+            <i class="fa-solid fa-heart small-favorite-icon" tabindex="0"></i>
+        </div>
+
+        <div class="imagen" data-id="5" data-tag="sardegna">
+            <img src="img/sardegna/Pola&Zara13.png" alt="Pola y Zara del Sardegna Empire">
+            <p>Pola y Zara</p>
+            <i class="fa-solid fa-heart small-favorite-icon" tabindex="0"></i>
+        </div>
+
+        <div class="imagen" data-id="6" data-tag="eagle">
+            <img src="img/eagle/Bremy5.png" alt="Bremy de la Eagle Union">
+            <p>Bremy</p>
+            <i class="fa-solid fa-heart small-favorite-icon" tabindex="0"></i>
+        </div>
+
+        <div class="imagen" data-id="7" data-tag="eagle">
+            <img src="img/eagle/Bremy13.png" alt="Bremy de la Eagle Union">
+            <p>Bremy</p>
+            <i class="fa-solid fa-heart small-favorite-icon" tabindex="0"></i>
+        </div>
+
+    </div>
+
+    <div id="modal" class="modal">
+        <span class="close">&times;</span>
+        <img id="modal-img" src="" alt="Imagen ampliada">
+        <i class="fa-solid fa-heart favorite-icon" id="favorite-btn" tabindex="0"></i>
+    </div>
+    
+</section>
+
+<footer>
+    <a href="#top" class="back-to-top">Volver arriba</a>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
